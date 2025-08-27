@@ -31,6 +31,10 @@
     --input: 60 20% 90%;
     --ring: 220 80% 56%;
     --radius: 0.5rem;
+    font-family: var(--font-geist-sans), 'Fira Code', 'JetBrains Mono', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', monospace;
+    font-size: 16px;
+    letter-spacing: 0.01em;
+    transition: background 0.3s, color 0.3s;
   }
   .dark {
     --background: 200 40% 10%; /* dark teal background */
@@ -52,6 +56,10 @@
     --border: 200 30% 22%;
     --input: 200 30% 22%;
     --ring: 24 100% 60%;
+    font-family: var(--font-geist-sans), 'Fira Code', 'JetBrains Mono', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', monospace;
+    font-size: 16px;
+    letter-spacing: 0.01em;
+    transition: background 0.3s, color 0.3s;
   }
 }
 
@@ -110,4 +118,24 @@
 
 .dark * {
   scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+@layer components {
+  .text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+  .btn {
+    transition: box-shadow 0.2s, transform 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-radius: var(--radius);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    &:hover {
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+      transform: translateY(-2px) scale(1.03);
+    }
+  }
 }

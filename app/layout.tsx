@@ -8,8 +8,8 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorHandler } from './error-handler';
 
 export const metadata: Metadata = {
-  title: "CodeSprint - Online Coding Platform",
-  description: "Practice coding problems with real-time execution and testing",
+  title: "CodeOnMe - Online Coding Platform",
+  description: "CodeOnMe: Practice coding problems with real-time execution and testing in a smart, elegant, and interactive environment.",
   icons: {
     icon: '/favicon.ico',
   },
@@ -29,7 +29,7 @@ export default function RootLayout({
         <body className="antialiased">
           <div className="min-h-screen bg-gradient-to-br from-gray-900 via-black to-gray-800 flex items-center justify-center">
             <div className="text-center text-white p-8">
-              <h1 className="text-2xl font-bold mb-4">CodeSprint</h1>
+              <h1 className="text-2xl font-bold mb-4">CodeOnMe</h1>
               <p className="text-gray-400 mb-4">
                 Authentication is not configured. Please set up your environment variables.
               </p>

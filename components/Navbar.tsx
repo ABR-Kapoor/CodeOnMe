@@ -42,12 +42,12 @@ export function Navbar() {
             <Link href="/" className="flex items-center space-x-2">
               <Image 
                 src="/logo.png" 
-                alt="CodeSprint Logo" 
-                width={32} 
+                alt="CodeOnMe Logo"
+                width={32}
                 height={32} 
                 className="h-8 w-8"
               />
-              <span className="font-bold text-xl text-white">CodeSprint</span>
+              <span className="font-bold text-xl text-white">CodeOnMe</span>
             </Link>
           </div>
           <div className="flex items-center space-x-4">
@@ -88,12 +88,12 @@ export function Navbar() {
           <Link href="/" className="flex items-center space-x-2">
             <Image 
               src="/logo.png" 
-              alt="CodeSprint Logo" 
-              width={32} 
+              alt="CodeOnMe Logo"
+              width={32}
               height={32} 
               className="h-8 w-8"
             />
-            <span className="font-bold text-xl text-white">CodeSprint</span>
+            <span className="font-bold text-xl text-white">CodeOnMe</span>
           </Link>
         </div>
 
@@ -159,4 +159,4 @@ export function Navbar() {
       </div>
     </nav>
   );
-} 
+}

@@ -13,10 +13,10 @@ const AuthPage: React.FC = () => {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold text-gray-900 mb-3">
-            {isSignIn ? 'Welcome Back' : 'Join CodeSprint'}
+            {isSignIn ? 'Welcome Back' : 'Join CodeOnMe'}
           </h1>
           <p className="text-gray-600 text-lg">
-            {isSignIn ? 'Sign in to continue to CodeSprint' : 'Create your account to get started'}
+            {isSignIn ? 'Sign in to continue to CodeOnMe' : 'Create your account to get started'}
           </p>
         </div>
 
